@@ -112,6 +112,7 @@
       <DesignTimeSharedInput>True</DesignTimeSharedInput>
     </Compile>
     <Compile Include="Script\Common.vb" />
+    <Compile Include="Script\UpdateGuard.vb" />
     <Compile Include="Script\Constant.vb" />
     <Compile Include="Script\Model\Area.vb" />
   </ItemGroup>
