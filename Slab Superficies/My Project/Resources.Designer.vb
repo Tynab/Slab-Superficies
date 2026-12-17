@@ -61,6 +61,15 @@ Namespace My.Resources
         End Property
         
         '''<summary>
+        '''  Looks up a localized string similar to https://raw.githubusercontent.com/Tynab/Tynab/main/sha/Slab%20Superficies.
+        '''</summary>
+        Friend ReadOnly Property link_sha() As String
+            Get
+                Return ResourceManager.GetString("link_sha", resourceCulture)
+            End Get
+        End Property
+        
+        '''<summary>
         '''  Looks up a localized string similar to Slab Superficies.
         '''</summary>
         Friend ReadOnly Property app_name() As String
@@ -139,15 +148,6 @@ Namespace My.Resources
         Friend ReadOnly Property link_app() As String
             Get
                 Return ResourceManager.GetString("link_app", resourceCulture)
-            End Get
-        End Property
-        
-        '''<summary>
-        '''  Looks up a localized string similar to https://www.google.com/.
-        '''</summary>
-        Friend ReadOnly Property link_base() As String
-            Get
-                Return ResourceManager.GetString("link_base", resourceCulture)
             End Get
         End Property
         

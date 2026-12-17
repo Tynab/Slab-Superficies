@@ -153,9 +153,9 @@
     <value>https://raw.githubusercontent.com/Tynab/Tynab/main/app/Slab%20Superficies</value>
     <comment>đường dẫn tải phần mềm trên server</comment>
   </data>
-  <data name="link_base" xml:space="preserve">
-    <value>https://www.google.com/</value>
-    <comment>đường dẫn cơ bản</comment>
+  <data name="link_sha" xml:space="preserve">
+    <value>https://raw.githubusercontent.com/Tynab/Tynab/main/sha/Slab%20Superficies</value>
+    <comment>đường dẫn SHA-256 của bộ cài trên server (không bắt buộc)</comment>
   </data>
   <data name="link_ver" xml:space="preserve">
     <value>https://raw.githubusercontent.com/Tynab/Tynab/main/ver/Slab%20Superficies</value>

@@ -1,0 +1,23 @@
+name: build
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: microsoft/setup-msbuild@v2
+
+      - name: Build app (Release)
+        run: msbuild "Slab Superficies/Slab Superficies.vbproj" /p:Configuration=Release /v:minimal
+
+      - name: Unit tests
+        run: dotnet test "Slab Superficies.Tests/Slab Superficies.Tests.vbproj" -c Release

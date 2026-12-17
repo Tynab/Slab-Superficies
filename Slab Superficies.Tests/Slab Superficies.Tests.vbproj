@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Unit tests for Script\Calc.vb and Script\Model\Area.vb. The files are linked, not copied, so the tests need no console or WinForms and also run on .NET 8 (Linux or Windows). -->
+  <PropertyGroup>
+    <TargetFrameworks>net481;net8.0</TargetFrameworks>
+    <RootNamespace>Slab_Superficies.Tests</RootNamespace>
+    <IsPackable>false</IsPackable>
+    <OptionStrict>On</OptionStrict>
+    <OptionExplicit>On</OptionExplicit>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\Slab Superficies\Script\Calc.vb" Link="Calc.vb" />
+    <Compile Include="..\Slab Superficies\Script\Model\Area.vb" Link="Area.vb" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.11.1" />
+    <PackageReference Include="MSTest.TestAdapter" Version="3.6.4" />
+    <PackageReference Include="MSTest.TestFramework" Version="3.6.4" />
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+  </ItemGroup>
+</Project>
